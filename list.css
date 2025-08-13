@@ -1,0 +1,189 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap");
+
+/* Base styles */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  color: #2c3e50;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Headings */
+h1 {
+  color: #1e3a8a;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 2px #90caf9;
+}
+
+/* Ordered List Container */
+ol {
+  margin: 20px auto;
+  max-width: 1000px;
+  background-color: #ffffffee;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  animation: slideIn 1s ease-in;
+}
+
+/* Section Colors */
+ol > li:nth-child(odd) {
+  background-color: #f1f8e9;
+  border-left: 5px solid #66bb6a;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+ol > li:nth-child(even) {
+  background-color: #e8f5e9;
+  border-left: 5px solid #43a047;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* List Item Styling */
+li b {
+  font-size: 22px;
+  color: #0d47a1;
+}
+
+p {
+  margin: 8px 0;
+}
+
+/* Mark Tag Styling */
+mark {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+/* Image Styling */
+img {
+  border-radius: 10px;
+  margin: 15px 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 100%;
+  border: 2px solid #ccc;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Animated Marquee Style Replacement */
+marquee {
+  display: block;
+  color: #ffffff;
+  background-color: #1e88e5;
+  padding: 8px;
+  font-weight: bold;
+  margin: 10px 0;
+  border-radius: 5px;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+/* Nested List */
+ul {
+  margin-top: 10px;
+  margin-left: 25px;
+}
+
+ul li {
+  margin-bottom: 12px;
+}
+
+ul li p {
+  margin-left: 10px;
+  color: #444;
+}
+
+/* Horizontal Line Styling */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #ccc;
+  margin: 25px 0;
+}
+
+/* Links */
+a {
+  color: #1565c0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #0d47a1;
+}
+
+/* Center Elements */
+center {
+  display: block;
+  text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  ol {
+    padding: 20px;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  marquee {
+    font-size: 14px;
+  }
+}
